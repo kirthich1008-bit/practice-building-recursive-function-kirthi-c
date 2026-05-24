@@ -1,1 +1,0 @@
-# practice-building-recursive-function-kirthi-c
